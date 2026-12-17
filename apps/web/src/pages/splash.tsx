@@ -235,6 +235,19 @@ export default function SplashPage() {
             Login
           </button>
         </p>
+
+        <p className="mt-6 text-[12px] text-fx-text-dim">
+          Built by{' '}
+          <a
+            href="https://www.syntraai.tech"
+            target="_blank"
+            rel="noopener"
+            className="underline underline-offset-2 hover:text-white transition-colors"
+          >
+            Syntra AI
+          </a>
+          , custom software in Nashville
+        </p>
       </div>
     </div>
   );
